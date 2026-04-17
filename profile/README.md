@@ -11,7 +11,7 @@ The goal isn't productivity. The goal is that you finish the session feeling as 
 | Hook | What it does |
 |------|-------------|
 | [drink-water](https://github.com/humane-hooks/drink-water) | Reminds you to hydrate at humane intervals |
-| [stretch-break](https://github.com/humane-hooks/stretch-break) | Reminds you to stand up and move |
+| [stretch-break](https://github.com/humane-hooks/stretch-break) | Reminds you to move at humane intervals |
 
 ## Build Your Own
 
